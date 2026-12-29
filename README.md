@@ -22,3 +22,22 @@
   - 1) use Shapiro-Wilk Test for Normality
   - 2) Weekday vs. Weekend Comparison (Welch's t-test and Mann–Whitney U)
 
+
+
+# Daily Ticket Sales & Staffing Overview (Power BI)
+
+An interactive Power BI dashboard analyzing daily visitor demand, ticket mix (standard vs. VIP), and staffing allocation across the week and across seasons.
+
+## Dashboard Preview
+![Daily Ticket Sales and Staffing Dashboard](dashboard-overview.png)
+
+## Key Insights
+- **Demand & Staffing Alignment:** Monthly ticket volume peaks between May and August (~192K–200K/month) and dips in winter (~102K–137K/month), with average daily staffing scaling accordingly from ~33 to ~40 staff per day.
+- **Ticket Mix Opportunity:** Standard entry tickets account for 91.74% of volume (~1,790K) while VIP tickets make up 8.26% (~161K), highlighting room for peak-season VIP upselling.
+- **Consistent Role Mix:** The percentage breakdown across Admission, Bar, Tour, VIP, and Reception roles remains nearly identical every day of the week, even on higher-traffic weekends.
+
+## Tools & Skills Used
+- **Power BI Desktop** (Power Query data cleaning, DAX measures, interactive cross-filtering)
+- **Data Analysis** (seasonality analysis, KPI design, staffing ratio tracking)
+
+> **Note:** Raw datasets and `.pbix` source files are kept private. This repository serves as a portfolio showcase of the finished analysis and dashboard design.
